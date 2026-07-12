@@ -1,7 +1,9 @@
-function App() {
-  return (
-    <h1>EcoSpManagement Platform</h1>
-  );
+import AppRoutes from "./routes/AppRoutes";
+
+function App(){
+
+    return <AppRoutes/>
+
 }
 
 export default App;
