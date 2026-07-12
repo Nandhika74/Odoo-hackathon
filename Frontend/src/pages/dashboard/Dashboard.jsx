@@ -1,14 +1,15 @@
 import "../../styles/dashboard.css";
+import RecentActivities from "../../components/dashboard/RecentActivities";
+import ESGGoals from "../../components/dashboard/ESGGoals";
 import ScoreCard from "../../components/dashboard/ScoreCard";
-
+import ESGChart from "../../components/dashboard/ESGChart";
+import DepartmentRanking from "../../components/dashboard/DepartmentRanking";
 const Dashboard = () => {
   return (
     <div className="dashboard">
-
       <h1>Dashboard</h1>
 
       <div className="dashboard-grid">
-
         <ScoreCard
           title="Overall ESG Score"
           value="82%"
@@ -32,10 +33,24 @@ const Dashboard = () => {
           value="95%"
           color="#F59E0B"
         />
-
       </div>
 
+      <div className="dashboard-analytics">
+
+    <ESGChart />
+
+    <DepartmentRanking />
+
+</div>
+<div className="dashboard-bottom">
+
+    <RecentActivities />
+
+    <ESGGoals />
+
+</div>
     </div>
+
   );
 };
 
