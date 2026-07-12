@@ -1,0 +1,40 @@
+@import "./variables.css";
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+}
+
+.table thead {
+    background: #F8FAFC;
+}
+
+.table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: var(--text-dark);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.table td {
+    padding: 14px 16px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table tbody tr:hover {
+    background: #F9FAFB;
+    transition: 0.2s ease;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}

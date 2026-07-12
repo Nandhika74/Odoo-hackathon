@@ -1,0 +1,26 @@
+.environment-page{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.environment-dashboard{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,
+td{
+    padding:12px;
+    border-bottom:1px solid #E5E7EB;
+}
+
+progress{
+    accent-color:#16A34A;
+}
