@@ -20,7 +20,7 @@ const MainLayout = () => {
             <div
                 style={{
                     flex: 1,
-                    marginLeft: "250px",
+                    marginLeft: "260px",
                 }}
             >
 
